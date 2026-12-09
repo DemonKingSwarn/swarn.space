@@ -1,0 +1,4 @@
+{
+  "Languages": ["Python", "GDScript", "Lua", "C#", "Go", "Jai"],
+  "Tools": ["Git", "Docker/Podman", "Vim", "Linux", "just", "Unity", "Godot"]
+}

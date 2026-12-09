@@ -1,0 +1,4 @@
+# `/llmt.txt` is an alias for `/llm.txt`.
+#
+# Use https://swarn.space/llm.txt as the canonical context file.
+# This alias exists because some visitors and prompts expect the `/llmt.txt` path.

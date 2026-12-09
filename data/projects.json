@@ -1,0 +1,40 @@
+[
+  {
+    "title": "GoRTX",
+    "description": "CPU-based ray tracer in Go implementing multi-material rendering, anti-aliasing and depth of field.",
+    "link": "https://github.com/DemonKingSwarn/GoRTX",
+    "type": "project"
+  },
+  {
+    "title": "luffy",
+    "description": "A CLI tool to stream/download movies and TV shows.",
+    "link": "https://github.com/DemonKingSwarn/luffy",
+    "type": "project"
+  },
+  {
+    "title": "hypr-wellbeing",
+    "description": "App usage logger for Hyprland and Niri wayland compositors.",
+    "link": "https://github.com/DemonKingSwarn/hypr-wellbeing",
+    "type": "project"
+  },
+  {
+    "title": "demonfm",
+    "description": "A C# TUI file manager.",
+    "link": "https://github.com/DemonKingSwarn/demonfm",
+    "type": "project"
+  },
+  {
+    "title": "SuperPacker",
+    "description": "An idle game about packing boxes! Solo-developed and published on Steam using Godot.",
+    "link": "https://store.steampowered.com/app/3926560/SuperPacker/",
+    "type": "game",
+    "meta": "Godot · Steam · 2025"
+  },
+  {
+    "title": "Meteorite Mayday: Planet Panic",
+    "description": "Protect the planet from a meteor shower heading your way.",
+    "link": "https://gamersinunity-studio.itch.io/meteorite-mayday-planet-panic",
+    "type": "game",
+    "meta": "Unity · itch.io · 2023"
+  }
+]
