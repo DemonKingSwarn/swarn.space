@@ -1,18 +1,37 @@
-Swarnaditya Singh
-Software Development Engineer
 
-Hey, I'm a software development engineer and indie game developer based in
-India. I build CLI tools, ray tracers, and games, and I'm a Linux enthusiast,
-open-source contributor, and a fan of minimalist software that works.
+[38;2;255;199;112m  ███████╗██╗    ██╗ █████╗ ██████╗ ███╗   ██╗[0m
+[38;2;255;199;112m  ██╔════╝██║    ██║██╔══██╗██╔══██╗████╗  ██║[0m
+[38;2;255;199;112m  ███████╗██║ █╗ ██║███████║██████╔╝██╔██╗ ██║[0m
+[38;2;255;199;112m  ╚════██║██║███╗██║██╔══██║██╔══██╗██║╚██╗██║[0m
+[38;2;255;199;112m  ███████║╚███╔███╔╝██║  ██║██║  ██║██║ ╚████║[0m
+[38;2;255;199;112m  ╚══════╝ ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝[0m
+[38;2;218;65;54m  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m
+  [1mSwarnaditya Singh[0m
+  Software Development Engineer / Indie Game Developer
+  [38;2;110;220;220mhttps://swarn.space[0m
 
-I specialise in Go, C#, and GDScript, and I've shipped games on Steam and
-itch.io using Unity and Godot. When I'm not coding I'm ricing my Linux setup,
-gaming, or exploring obscure languages like Jai.
+[90m  ┌─ About ────────────────────────────────────────────────────────────────┐[0m
+[90m  │[0m I build games, CLI tools, ray tracers and low-level software.          [90m│[0m
+[90m  │[0m Linux enthusiast, open-source contributor and indie game developer     [90m│[0m
+[90m  │[0m based in India. I like minimalist software that just works.            [90m│[0m
+[90m  │[0m                                                                        [90m│[0m
+[90m  │[0m I work with Jai, Go, C#, and GDScript, and have shipped games          [90m│[0m
+[90m  │[0m on Steam and itch.io using Unity and Godot.                            [90m│[0m
+[90m  └────────────────────────────────────────────────────────────────────────┘[0m
 
+[90m  ┌─ Links ────────────────────────────────────────────────────────────────┐[0m
+[90m  │[0m [38;2;255;199;112mProjects    [0m[38;2;110;220;220mhttps://swarn.space/projects[0m                               [90m│[0m
+[90m  │[0m [38;2;255;199;112mBlog        [0m[38;2;110;220;220mhttps://blog.swarn.space[0m                                   [90m│[0m
+[90m  │[0m [38;2;255;199;112mResume      [0m[38;2;110;220;220mhttps://swarn.space/resume.pdf[0m                             [90m│[0m
+[90m  │[0m [38;2;255;199;112mLLM.txt     [0m[38;2;110;220;220mhttps://www.swarn.space/llm.txt[0m                            [90m│[0m
+[90m  │[0m [38;2;255;199;112mGitHub      [0m[38;2;110;220;220mhttps://github.com/DemonKingSwarn[0m                          [90m│[0m
+[90m  │[0m [38;2;255;199;112mEmail       [0m[38;2;110;220;220mswarnadityasingh@pm.me[0m                                     [90m│[0m
+[90m  └────────────────────────────────────────────────────────────────────────┘[0m
 
-projects  https://demonkingswarn.live/projects.html
-blog      https://demonkingswarn.is-a.dev/blog
-resume    https://demonkingswarn.live/resume.pdf
-llm.txt   https://demonkingswarn.live/llm.txt
+  [1mLegend[0m
 
-email     swarnadityasingh@pm.me
+  [38;2;145;215;130m$[0m curl -L swarn.space               [38;2;110;220;220mYou are here.[0m
+  [38;2;145;215;130m$[0m curl -L swarn.space/llm.txt       [38;2;110;220;220mMachine-readable overview.[0m
+
+  [90mBuilt for humans. Readable by machines.[0m
+
